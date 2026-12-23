@@ -1,6 +1,6 @@
 # CI/CD Pipeline using GitHub Actions 🚀
 
-This project demonstrates a basic CI/CD pipeline that automatically runs a Python script on every code push.
+This project demonstrates a basic continuous integration pipeline for a small Python application. GitHub Actions runs a unit test and then starts the application on pushes and pull requests.
 
 ## 🔧 Tech Stack
 - Python
@@ -13,7 +13,14 @@ This project demonstrates a basic CI/CD pipeline that automatically runs a Pytho
 - Executes Python script automatically
 
 ## ▶️ How it works
-Whenever code is pushed to the repository, GitHub Actions triggers a workflow that runs the Python script.
+The workflow uses a supported Python version, runs the test suite, and checks that the application starts successfully.
+
+Run the checks locally:
+
+```bash
+python -m unittest discover -s tests -v
+python app.py
+```
 
 ## 📌 Output
 The pipeline runs successfully with a green tick in the Actions tab.
